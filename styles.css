@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #020617);
+    color: #fff;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(90deg, #1e3a8a, #2563eb);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+
+header h1 {
+    font-size: 32px;
+   margin-bottom: 10px;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+select {
+    padding: 12px;
+    width: 240px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+    background: #1e293b;
+    color: #fff;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+select:hover {
+    background: #334155;
+}
+
+.comparison {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #1e293b;
+    width: 320px;
+    border-radius: 15px;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.card img {
+    width: 100;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.card h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #38bdf8;
+}
+
+.feature {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    margin: 8px 0px;
+    border-radius: 8px;
+    background: #0f172a;
+    transition: 0.3s;
+}
+
+.feature span {
+    font-weight: bold;
+}
+
+.highlight {
+    background: linear-gradient(90deg, #22c55e, #16a34a);
+}
+
+.price {
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 10px;
+    color: #facc15;
+}
+
+.product-image {
+    width: 100%;
+    max-width: 250px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+@media(max-width: 768px) {
+    .controls {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .comparsion {
+        flex-direction: column;
+        align-items: center;
+    }
+}
